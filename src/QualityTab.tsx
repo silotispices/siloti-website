@@ -1,0 +1,5 @@
+import { reportLinks, ASSET, siteImages } from "./SiteData";
+
+export default function QualityTab() {
+  return <section className="section quality" id="quality"><div className="quality-layout"><div className="quality-copy"><p className="overline">OUR COMMITMENT</p><h2>Quality &amp; Testing</h2><p>We don’t believe quality should be based only on what we say.</p><p>Our products are tested and supported by product-specific test certificates, covering relevant quality and safety parameters. These tests help us maintain consistency and give our customers greater confidence in what they bring into their kitchens.</p><p>Because for us, transparency is an important part of quality.</p><div className="report-list">{reportLinks.map(report => <a className="report-link" key={report.file} href={`${ASSET}${report.file}`} target="_blank" rel="noreferrer">View {report.name} (PDF) ↗</a>)}</div></div><img className="feature-image" src={siteImages.quality} alt="Original Siloti quality and testing visual" /></div></section>;
+}

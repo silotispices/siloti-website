@@ -1,0 +1,7 @@
+import { useState } from "react";
+import { siteImages } from "./SiteData";
+
+export default function AboutTab() {
+  const [expanded, setExpanded] = useState(false);
+  return <section className="section about" id="about"><div className="split-layout"><div className="split-copy"><p className="overline">THOUGHTFULLY SOURCED · CAREFULLY HANDLED</p><h2>About Siloti</h2><p>At Siloti, we believe the quality of the food we enjoy begins with the ingredients we bring into our kitchens. From raw-material selection to hygienic processing, quality testing and responsible packaging, we pay attention to every step.</p>{expanded && <div className="read-more"><p>Inspired by India’s rich culinary heritage and the evolving needs of today’s consumers, Siloti brings together familiar ingredients and a thoughtful approach to everyday food choices. Our range begins with essential spices and is envisioned to grow into whole spices, specialty flours, premium dry fruits, tea and coffee.</p><p>For us, Siloti represents thoughtful selection, consistent quality, and the trust we strive to earn every day.</p></div>}<button className="read-button" type="button" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>{expanded ? "Read less −" : "Read more about Siloti +"}</button></div><img className="feature-image" src={siteImages.about} alt="Siloti spices and carefully selected raw ingredients" /></div></section>;
+}
