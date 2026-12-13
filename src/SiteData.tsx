@@ -39,8 +39,6 @@ export type SpiceProduct = {
   sizes: SpiceSize[];
 };
 
-const asset = (name: string) => `${ASSET}${name}`;
-
 export const products: SpiceProduct[] = [
   {
     id: "turmeric",
@@ -120,6 +118,7 @@ export const navigation = [
 ];
 
 export const customerReviews = [
+  { text: "I recently tried Siloti spices and really liked the quality. They are fresh, have a nice aroma and add good flavour to everyday cooking. Definitely worth trying!", author: "Sumitra Devi" },
   { text: "Quality is very good. As soon as I opened the packet, the aroma of turmeric I felt was wonderful.", author: "Rahul Garg" },
   { text: "Loved the natural colour and fresh aroma. Feels like good quality homemade haldi.", author: "Pooja" },
 ];
